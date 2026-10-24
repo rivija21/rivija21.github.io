@@ -1,0 +1,51 @@
+# Site settings. Change anything here, then rebuild (python3 build.py).
+
+title: Rivija Pesara
+author: Rivija Pesara
+url: https://rivija21.github.io
+source: https://github.com/rivija21/rivija21.github.io
+description: >-
+  Rivija Pesara, an electronic and telecommunication engineering undergraduate at the
+  University of Moratuwa. Notes on hardware, signals, compilers and machine learning.
+
+# The prompt in the top-left corner:  rivija@moratuwa:~$
+prompt_user: rivija
+prompt_host: moratuwa
+
+# Who you are. `intro` is shown at the top of the home page, `bio` in the sidebar.
+name: Rivija Pesara
+role: Electronic & telecommunication engineering undergraduate · University of Moratuwa, Sri Lanka
+short_role: ENTC undergrad · University of Moratuwa
+intro: >-
+  I like to understand things all the way down, so I build them from scratch: a CPU and an
+  operating system on an FPGA, a C compiler for RISC-V, digital filters you can hear, and a
+  neural network down to its gradients. This is where I write about how they work, and post
+  updates on what I'm making.
+bio: >-
+  I build hardware and software from scratch, and write about how it works. Interested in
+  digital and analog systems, embedded systems and computer vision.
+
+# A photo: put it in static/images/ and write e.g. /images/me.jpg here. Empty shows your initials.
+avatar: ""
+initials: RP
+
+links:
+  - label: github
+    url: https://github.com/rivija21
+  - label: email
+    url: mailto:tympani_cheeky_0p@icloud.com
+  - label: rss
+    url: /feed.xml
+
+nav:
+  - label: blog
+    url: /
+  - label: projects
+    url: /projects/
+  - label: updates
+    url: /updates/
+  - label: about
+    url: /about/
+
+home_posts: 10       # posts shown on the home page (the rest are in the archive)
+sidebar_updates: 5   # updates shown in the sidebar

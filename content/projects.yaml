@@ -1,0 +1,78 @@
+# The projects page, in this order. Fields:
+#   id (used in links), name, year, what (Markdown allowed), tech, repo, post, note
+
+- id: bedrock
+  name: bedrock
+  year: 2026
+  what: My own computer on a Tang Nano 20K FPGA. My own instruction set, two CPUs in Verilog, caches and an SDRAM controller, a C compiler and a small Unix-like OS.
+  tech: [Verilog, C, Python, FPGA]
+  post: /posts/building-my-own-computer/
+  note: private repo
+
+- id: silicon-path
+  name: silicon-path
+  year: 2026
+  what: Follow a C program all the way down to hardware. A compiler, assembler and linker for RISC-V, then a 5-stage pipeline with caches, all shown step by step.
+  tech: [compilers, RISC-V, computer architecture]
+  repo: https://github.com/rivija21/silicon_RISC
+  post: /posts/from-c-to-risc-v/
+
+- id: neural-lab
+  name: neural-lab
+  year: 2026
+  what: A deep-learning engine written from scratch, with reverse-mode autodiff, convolutions and optimisers. It learns to read handwritten digits (MNIST).
+  tech: [machine learning, autodiff]
+  post: /posts/neural-network-from-scratch/
+  note: private repo
+
+- id: filter-lab
+  name: filter-lab
+  year: 2026
+  what: Design digital filters, drag their poles and zeros, and hear the result live on music or your microphone.
+  tech: [DSP, filter design, audio]
+  repo: https://github.com/rivija21/interactive-DSP
+  post: /posts/filters-you-can-hear/
+
+- id: fall-detection
+  name: elderly-fall-detection
+  year: 2026
+  what: Semester 2 engineering design project (team of four). A privacy-preserving bathroom fall detector using 60 GHz mmWave radar and an ESP32-S3, with no cameras.
+  tech: [ESP32-S3, mmWave radar, C++, PCB]
+  repo: https://github.com/rivija21/elderly-fall-detection-and-alerting
+
+- id: nexus
+  name: nexus-cdp
+  year: 2026
+  what: Semester 3 communication design project. A complete end-to-end communication system built in GNU Radio.
+  tech: [GNU Radio, Python, communications]
+  repo: https://github.com/rivija21/Nexus--CDP
+
+- id: ivcs
+  name: ivcs
+  year: 2025
+  what: Term 1 project with Chenul and Vihara. An intelligent vehicular communication system for emergency-vehicle pass-through, road-hazard reports and crash data logging.
+  tech: [IoT, CAN bus, web]
+  repo: https://github.com/rivija21/ivcs-v3.1
+
+- id: ascii-sims
+  name: ascii-sims
+  year: 2026
+  what: Terminal animations in C++. The spinning donut, flying in 3D, and a ripple tank you can click.
+  tech: [C++, physics]
+  repo: https://github.com/rivija21/ASCII-doughnut
+  post: /posts/ascii-donut-and-ripples/
+
+- id: wifi-autologin
+  name: uom-wifi-autologin
+  year: 2026
+  what: Logs you in to the University of Moratuwa Wi-Fi automatically, on Mac and Windows.
+  tech: [Python, PowerShell, networking]
+  repo: https://github.com/rivija21/captive-portals
+  post: /posts/campus-wifi-auto-login/
+
+- id: digital-designs
+  name: digital-designs
+  year: 2026
+  what: My SystemVerilog learning exercises, designs and testbenches.
+  tech: [SystemVerilog]
+  repo: https://github.com/rivija21/digital-designs
