@@ -1,9 +1,11 @@
 # Updates: one per line, newest anywhere (they're sorted by date).
 # Format:  YYYY-MM-DD  what happened. [Links](/posts/...) and `code` work.
 
+2026-11-27  Website is now live at rivija.me! [website] (https://rivija.me/)
+2026-11-16  Risc-V out-of-order execution processor is now under development.
 2026-10-24  New website! This blog replaces the avocado poster. [Hello, world](/posts/hello-world/)
 2026-10-24  Wrote a full guide to Flint, the teaching OS kernel inside Bedrock, and fixed the 5 bugs that writing it turned up.
-2026-10-23  Bedrock r4: a write-back system cache and a new `czero` instruction. The pipelined CPU now averages 1.34 cycles per instruction on my benchmark. [The story so far](/posts/building-my-own-computer/)
+2026-10-23  Bedrock revision 4. The pipelined CPU now averages 1.34 cycles per instruction on my benchmark. [The story so far](/posts/building-my-own-computer/)
 2026-10-19  Neural Lab trains LeNet to 98.7% on MNIST in 13 seconds on my M1. [How](/posts/neural-network-from-scratch/)
 2026-10-17  My ASCII sims got a ripple tank you can click. [Read more](/posts/ascii-donut-and-ripples/)
 2026-10-16  Silicon Path is on GitHub: [silicon_RISC](https://github.com/rivija21/silicon_RISC)
