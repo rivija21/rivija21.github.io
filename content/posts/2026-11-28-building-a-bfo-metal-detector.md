@@ -1,8 +1,8 @@
-\---
+---
 
 title: "Building a beat frequency oscillator metal detector"
 date: 2026-11-28
-tags: \[hardware, analog, pcb]
+tags: [hardware, analog, pcb]
 cover: /covers/bfo-metal-detector.svg
 summary: A third-semester analog design project. Two Colpitts oscillators, a discrete Gilbert-cell mixer, a custom PCB and a 7 cm detection range. What worked, what did not, and what component availability decided.
 ---
