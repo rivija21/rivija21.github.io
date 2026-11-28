@@ -11,7 +11,7 @@ I'm interested in digital and analog systems, embedded systems and computer visi
 
 | Area | Tools and topics |
 | --- | --- |
-| Digital hardware | Verilog and SystemVerilog, FPGAs (Tang Nano 20K), Verilator, computer architecture |
+| Digital hardware | Verilog and SystemVerilog, FPGAs, Verilator, computer architecture |
 | Embedded | ESP32-S3, sensors and mmWave radar, PCB design |
 | Signals | DSP and filter design, communication systems in GNU Radio |
 | Software | C, C++, Python, compilers |
