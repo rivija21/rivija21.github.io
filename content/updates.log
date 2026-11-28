@@ -1,7 +1,7 @@
 # Updates: one per line, newest anywhere (they're sorted by date).
 # Format:  YYYY-MM-DD  what happened. [Links](/posts/...) and `code` work.
 
-2026-11-27  Website is now live at rivija.me! [website] (https://rivija.me/)
+2026-11-27  Website is now live at rivija.me! [website](https://rivija.me/)
 2026-11-16  Risc-V out-of-order execution processor is now under development.
 2026-10-24  New website! This blog replaces the avocado poster. [Hello, world](/posts/hello-world/)
 2026-10-24  Wrote a full guide to Flint, the teaching OS kernel inside Bedrock, and fixed the 5 bugs that writing it turned up.
