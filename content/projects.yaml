@@ -15,15 +15,6 @@
   what: Follow a C program all the way down to hardware. A compiler, assembler and linker for RISC-V, then a 5-stage pipeline with caches, all shown step by step.
   tech: [compilers, RISC-V, computer architecture]
   repo: https://github.com/rivija21/silicon_RISC
-  post: /posts/from-c-to-risc-v/
-
-- id: neural-lab
-  name: neural-lab
-  year: 2026
-  what: A deep-learning engine written from scratch, with reverse-mode autodiff, convolutions and optimisers. It learns to read handwritten digits (MNIST).
-  tech: [machine learning, autodiff]
-  post: /posts/neural-network-from-scratch/
-  note: private repo
 
 - id: filter-lab
   name: filter-lab
@@ -64,10 +55,9 @@
 - id: ascii-sims
   name: ascii-sims
   year: 2026
-  what: Terminal animations in C++. The spinning donut, flying in 3D, and a ripple tank you can click.
+  what: Terminal animations in C++. The spinning donut, flying in 3D, with all the physics & math.
   tech: [C++, physics]
-  repo: https://github.com/rivija21/ASCII-doughnut
-  post: /posts/ascii-donut-and-ripples/
+  note: private repo
 
 - id: wifi-autologin
   name: uom-wifi-autologin
