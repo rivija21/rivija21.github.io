@@ -15,15 +15,15 @@ The short version of what we learned is a line from our report: the topology was
 
 A beat frequency oscillator (BFO) turns a detection problem into a frequency measurement. The search coil is the inductor of an LC oscillator, so its frequency is
 
-$$f\_0 = \\frac{1}{2\\pi\\sqrt{L,C\_{eq}}}$$
+$$f_0 = \frac{1}{2\pi\sqrt{L\,C_{eq}}}$$
 
 A metal object near the coil changes the effective inductance. In a non-ferrous target, eddy currents set up an opposing field, the inductance falls and the frequency rises. In a ferrous target, the permeability of the flux path can raise the inductance instead. Differentiating the expression above gives the sensitivity:
 
-$$\\frac{\\Delta f}{f} = -\\frac{1}{2},\\frac{\\Delta L}{L}$$
+$$\frac{\Delta f}{f} = -\frac{1}{2}\,\frac{\Delta L}{L}$$
 
 A shift of a few hundred hertz on a 160 kHz carrier is hard to read directly. A second, identical oscillator with a fixed inductor is left undisturbed, and a mixer multiplies the two outputs. After low-pass filtering only the difference term remains:
 
-$$f\_{beat} = \\left| f\_{search} - f\_{ref} \\right|$$
+$$f_{beat} = \left| f_{search} - f_{ref} \right|$$
 
 The same few hundred hertz is now a clearly audible change of pitch in a tone of a few kilohertz.
 
