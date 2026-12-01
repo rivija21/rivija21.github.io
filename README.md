@@ -47,3 +47,10 @@ draft: true                        # optional, hides the post unless you pass --
 
 Markdown extras: tables, footnotes, code blocks with a title (```` ```python title="file.py" ````),
 and maths with `$...$` or `$$...$$` (rendered by KaTeX).
+
+## License
+
+This repository uses a dual-licensing model to separate the site engine/theme from personal written content:
+
+* **Source Code & Theme (`MIT License`):** The build scripts (`build.py`), HTML templates, CSS stylesheets, JavaScript files, and site configuration are licensed under the [MIT License](LICENSE). You are free to fork, modify, and use the template for your own website.
+* **Written Content & Media (`All Rights Reserved` / `CC BY-NC-SA 4.0`):** All blog posts, articles, essays, and personal images/diagrams (located in `posts/`, `content/`, and `assets/images/`) are governed by [LICENSE-CONTENT](LICENSE-CONTENT) and may not be republished as your own work.
