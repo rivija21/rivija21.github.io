@@ -51,6 +51,7 @@
   what: Semester 3 analog design project. A pure analog metal detector with Colpittz oscillators and double balances Gilbert Cell.
   tech: [Analog, hardware, PCB]
   repo: https://github.com/rivija21/BFO-metal-detector
+  post: /posts/building-a-bfo-metal-detector/
 
 - id: ascii-sims
   name: ascii-sims
