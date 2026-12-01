@@ -34,5 +34,3 @@ Every post is a Markdown file. A short Python script turns them into these pages
 - CV: [RivijaPesara.pdf](/files/RivijaPesara.pdf)
 - GitHub: [rivija21](https://github.com/rivija21)
 - Email: [tympani_cheeky_0p@icloud.com](mailto:tympani_cheeky_0p@icloud.com)
-
-Fun fact: I'm mostly a villain, but sometimes a hero.
