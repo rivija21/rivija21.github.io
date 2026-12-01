@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Rivija Pesara Wijesundara
+# SPDX-License-Identifier: MIT
+
 #!/usr/bin/env python3
 """Build the blog into _site/.
 
