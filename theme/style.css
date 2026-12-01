@@ -68,10 +68,10 @@ img { max-width: 100%; height: auto; }
 
 /* ---------- Two columns: posts and sidebar ---------- */
 .layout {
-  display: grid; grid-template-columns: minmax(0, 1fr) 290px; gap: 56px;
+  display: grid; grid-template-columns: minmax(0, 760px); justify-content: start;
   padding-top: 36px; padding-bottom: 72px;
 }
-@media (max-width: 900px) { .layout { grid-template-columns: minmax(0, 1fr); gap: 44px; } }
+@media (max-width: 900px) { .layout { grid-template-columns: minmax(0, 1fr); } }
 
 .cmd { font: 400 0.9rem/1.5 var(--mono); color: var(--ink-soft); margin: 0 0 14px; overflow-wrap: anywhere; }
 .ps1 { color: var(--green); font-weight: 600; }
