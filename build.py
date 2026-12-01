@@ -311,7 +311,6 @@ def shell(cfg, site, *, path, main, title=None, description=None, cwd=None,
 <main id="main" class="main">
 {main}
 </main>
-{sidebar_html(cfg, site, show_who)}
 </div>
 <footer class="site-footer">
   <div class="wrap">
