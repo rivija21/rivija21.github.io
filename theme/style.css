@@ -68,7 +68,7 @@ img { max-width: 100%; height: auto; }
 
 /* ---------- Two columns: posts and sidebar ---------- */
 .layout {
-  display: grid; grid-template-columns: minmax(0, 760px); justify-content: start;
+  display: grid; grid-template-columns: minmax(0, 760px); justify-content: center;
   padding-top: 36px; padding-bottom: 72px;
 }
 @media (max-width: 900px) { .layout { grid-template-columns: minmax(0, 1fr); } }
