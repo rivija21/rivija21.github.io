@@ -18,8 +18,6 @@ Team Nexus built this for the third-semester Communication Design Project (EN213
 
 ## MAC layer
 
-I designed and implemented the MAC layer, including the deficit round-robin (DRR) scheduler. The rest of the system is team work.
-
 - The hub sends a map (MAP) every 200 ms that lists the grants for the next uplink slots.
 - Grants are sized in byte-equivalents of 32 samples, so one scheduler serves both modulations.
 - DRR hands out whole data frames per member at that member's uplink cost: 322 byte-equivalents at DBPSK, 168 at π/4-DQPSK.
