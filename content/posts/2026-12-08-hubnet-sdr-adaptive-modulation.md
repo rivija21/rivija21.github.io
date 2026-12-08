@@ -98,4 +98,4 @@ The adaptive behaviour was also exercised with the real GNU Radio node block ove
 - Platform: [GNU Radio](https://www.gnuradio.org/).
 - Cryptography: the [cryptography](https://cryptography.io/) library, the [Noise Protocol Framework](https://noiseprotocol.org/) and Ed25519 as specified in [RFC 8032](https://www.rfc-editor.org/rfc/rfc8032).
 - Module lecturers: Professor Tharaka Samarasinghe and Dr Kasun Hemachandra.
-- My own work: the MAC layer and its DRR scheduler. Everything else was built by the team.
+- My own work: the MAC layer and its DRR scheduler.
