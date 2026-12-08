@@ -4,7 +4,6 @@ date: 2026-12-08
 tags: [dsp, hardware, sdr]
 cover: /covers/hubnet-sdr-adaptive-modulation.svg
 summary: Team Nexus built a star network of software-defined radios with an elected hub, a TDMA uplink, end-to-end encrypted chat and per-link choice between DBPSK and π/4-DQPSK. This post covers the design, the simulated and measured results, and the limits.
-draft: true
 ---
 
 Team Nexus built this for the third-semester Communication Design Project (EN2130) at the University of Moratuwa. It is a network of software-defined radios (ANT-SDR E200, PlutoSDR-compatible) driven from GNU Radio. Any number of nodes share one FDD channel pair. One node is elected hub and schedules everyone else's transmissions. Chat, files and voice notes are end-to-end encrypted, and the hub chooses the modulation for every link separately. This post describes release r7.2, which adds π/4-DQPSK to a DBPSK network. The code is in [rivija21/hubnet-sdr](https://github.com/rivija21/hubnet-sdr).
