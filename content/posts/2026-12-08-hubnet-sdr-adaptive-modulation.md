@@ -4,6 +4,7 @@ date: 2026-12-08
 tags: [dsp, hardware, sdr]
 cover: /covers/hubnet-sdr-adaptive-modulation.svg
 summary: Team Nexus built a star network of software-defined radios with an elected hub, a TDMA uplink, end-to-end encrypted chat and per-link choice between DBPSK and π/4-DQPSK. This post covers the design, the simulated and measured results, and the limits.
+draft: true
 ---
 
 Team Nexus built this for the third-semester Communication Design Project (EN2130) at the University of Moratuwa. It is a network of software-defined radios (ANT-SDR E200, PlutoSDR-compatible) driven from GNU Radio. Any number of nodes share one FDD channel pair. One node is elected hub and schedules everyone else's transmissions. Chat, files and voice notes are end-to-end encrypted, and the hub chooses the modulation for every link separately. This post describes release r7.2, which adds π/4-DQPSK to a DBPSK network. The code is in [rivija21/hubnet-sdr](https://github.com/rivija21/hubnet-sdr).
@@ -11,6 +12,7 @@ Team Nexus built this for the third-semester Communication Design Project (EN213
 ## Network
 
 - **Topology:** a star. The hub transmits continuously on the downlink and grants the uplink in time slots.
+- **Radio settings:** a 1 MS/s sample rate and an FDD pair at 910.2 MHz and 915.2 MHz.
 - **Election:** every node runs the same program. If the hub disappears, another node takes over.
 - **Application:** pairwise encrypted chat, a group conversation for all nodes, files, voice notes and a Snakes & Ladders game.
 - **Hub visibility:** the hub relays private conversations without being able to read them. It is a member of the group, so it can read group messages.
@@ -96,4 +98,4 @@ The adaptive behaviour was also exercised with the real GNU Radio node block ove
 - Platform: [GNU Radio](https://www.gnuradio.org/).
 - Cryptography: the [cryptography](https://cryptography.io/) library, the [Noise Protocol Framework](https://noiseprotocol.org/) and Ed25519 as specified in [RFC 8032](https://www.rfc-editor.org/rfc/rfc8032).
 - Module lecturers: Professor Tharaka Samarasinghe and Dr Kasun Hemachandra.
-- My own work: the MAC layer and its DRR scheduler.
+- My own work: the MAC layer and its DRR scheduler. Everything else was built by the team.
