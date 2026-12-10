@@ -1,6 +1,7 @@
 # Updates: one per line, newest anywhere (they're sorted by date).
 # Format:  YYYY-MM-DD  what happened. [Links](/posts/...) and `code` work.
 
+2026-12-07  Pluto SDR based star network on GitHub: [post](/posts/hubnet-sdr-adaptive-modulation/) 
 2026-12-01  CV is now available at /about [My CV](https://rivija.me/files/RivijaPesara.pdf)
 2026-11-27  Website is now live at rivija.me! [website](https://rivija.me/)
 2026-11-16  Risc-V out-of-order execution processor is now under development.
