@@ -7,7 +7,8 @@ cover: /covers/bfo-metal-detector.svg
 summary: A third-semester analog design project. Two Colpitts oscillators, a discrete Gilbert-cell mixer, a custom PCB and a 7 cm detection range. What worked, what did not, and what component availability decided.
 ---
 
-For our third-semester analog design project at the University of Moratuwa, our team (Team Synergy) built a metal detector from discrete components: two LC oscillators, a transistor-level Gilbert-cell mixer, a filter, an audio amplifier, a 4-layer PCB and a 3D-printed handheld enclosure. The source files, report and manual are in the [project repository](REPLACE_WITH_REPO_URL).
+For our third-semester analog design project at the University of Moratuwa, our team (Team Synergy) built a metal detector from discrete components: two LC oscillators, a transistor-level Gilbert-cell mixer, a filter, an audio amplifier, a 4-layer PCB and a 3D-printed handheld enclosure. The source files, report and manual are in the [project repository](https://github.com/rivija21/BFO-metal-detector).
+
 
 The short version of what we learned is a line from our report: the topology was never the constraint. Component availability was.
 
